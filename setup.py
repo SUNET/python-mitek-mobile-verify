@@ -5,7 +5,7 @@ setup(
     version='0.0.2',
     packages=find_packages(exclude=['tests']),
     install_requires=[
-        'zeep==1.0.0'
+        'zeep==5.0.0'
     ],
     test_suite='nose2.collector.collector',
     tests_require=['nose2'],
